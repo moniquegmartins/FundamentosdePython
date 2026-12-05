@@ -17,6 +17,14 @@ def subtrair (n1, n2):
 def multiplicar (n1, n2):
     return n1 * n2
 
+def dividir (n1, n2):
+    if n2 == 0:
+        return("Aviso: Não é possível dividir por zero!")
+    else:
+        resultado = n1 / n2
+        return(f"Resultado da divisão é: {resultado:.2f}")
+    
+
 #Calculadora
 opcao = -1
 
@@ -56,14 +64,11 @@ while opcao != 0:
 
     elif opcao == 4:
         print("Você escolheu a opção: DIVISÃO")
-        numero1 = float(input("Digite o primeiro número: "))
-        numero2 = float(input("Digite o segundo número: "))
+        n1 = float(input("Digite o primeiro número: "))
+        n2 = float(input("Digite o segundo número: "))
 
-        if numero2 == 0:
-            print("Aviso: Não é possível dividir por zero!")
-        else:
-             resultado = numero1 / numero2
-             print(f"Resultado da divisão é: {resultado:.2f}")
+        resultado = dividir(n1, n2)
+        print(resultado) #Imprime o texto retornado da função
     
     elif opcao == 0:
         print("Calculadora encerrada.")

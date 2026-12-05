@@ -5,4 +5,4 @@ for numero in range(1, 16):
     n = int(input("Digite um numero inteiro: "))
     total = total + n
 
-print(f"A soma dos 15 números é: {soma}")
+print(f"Soma total : {total}")
